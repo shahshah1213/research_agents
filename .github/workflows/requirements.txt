@@ -1,0 +1,14 @@
+langgraph
+groq
+fastapi
+uvicorn
+apscheduler
+streamlit
+requests
+feedparser
+yfinance
+python-dotenv
+pandas
+lxml
+html5lib
+beautifulsoup4
